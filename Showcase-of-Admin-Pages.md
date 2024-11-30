@@ -1,5 +1,8 @@
 # Here is a showcase for Admin Pages:
 
+`The Data grid cells are editable in place.`
+
+
 ## Navigation:
 ![image](https://github.com/user-attachments/assets/247d5662-5abd-4507-92d5-6f9b456a267b)
 
